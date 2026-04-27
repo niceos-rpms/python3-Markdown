@@ -1,0 +1,42 @@
+{
+  "counts": {
+    "patches": 0,
+    "sources": 1,
+    "total": 1
+  },
+  "items": [
+    {
+      "dst_name": "Markdown-3.6.tar.gz",
+      "gost12": "3dd8f0fa662bf7e411308d95e5ddf98d271b08f37df9966ed8be77433eeb7b8b",
+      "index": 0,
+      "kind": "Source",
+      "pool_path": "Markdown-3.6.tar.gz",
+      "remote_url": "https://files.pythonhosted.org/packages/source/M/Markdown/Markdown-3.6.tar.gz",
+      "sha256": "ed4f41f6daecbeeb96e576ce414c41d2d876daa9a16cb35fa8ed8c2ddfad0224",
+      "size": 354715,
+      "token": "https://files.pythonhosted.org/packages/source/M/Markdown/Markdown-3.6.tar.gz",
+      "wanted": "Markdown-3.6.tar.gz"
+    }
+  ],
+  "lock_format": 2,
+  "package": {
+    "dir": "python3-Markdown",
+    "dir_policy": "spec-basename",
+    "epoch": null,
+    "evr": "3.6-1",
+    "name": "python3-Markdown",
+    "release": "1",
+    "version": "3.6"
+  },
+  "rpmspec_context": {
+    "defines": [],
+    "with": [],
+    "without": []
+  },
+  "spec": {
+    "file": "python3-Markdown.spec",
+    "gost12": "72859f9513c32b2d36716423a0895e91eb3b6ab60dbcc389d9fa6a9f8c10f130",
+    "preprocessed_sha256": "d6ce2248bb11881cbe4a625acfaeef7f1169a1a3c37307f7f260b5fd103c2653",
+    "sha256": "a4c50235dc2c58386c2f12dec1a0030f5b31b672077b0aa23e60d59d5d735180"
+  }
+}

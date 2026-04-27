@@ -1,0 +1,102 @@
+{
+  "cpe_candidates": [
+    {
+      "confidence": 0.15,
+      "cpe": "cpe:2.3:a:python3-markdown:python3-markdown:*:*:*:*:*:*:*:*",
+      "reason": "fallback package name"
+    }
+  ],
+  "dependencies_from_spec": {
+    "BuildRequires": [
+      "python3-devel",
+      "python3-pip",
+      "python3-setuptools",
+      "python3-wheel"
+    ],
+    "Provides": [
+      "python3-markdown"
+    ]
+  },
+  "generator": {
+    "name": "mkcore.py",
+    "vendor": "NiceSOFT",
+    "version": "4.0"
+  },
+  "identifiers": {
+    "purl_pypi": "pkg:pypi/Markdown@3.6",
+    "purl_rpm": "pkg:rpm/python3-Markdown@3.6-1"
+  },
+  "language_ecosystems": {
+    "pypi": {
+      "enabled": true,
+      "name": "Markdown",
+      "version": "3.6"
+    }
+  },
+  "last_diff_summary": {
+    "has_changes": false,
+    "sources_added": 0,
+    "sources_changed_same_name": 0,
+    "sources_removed": 0,
+    "spec_changed": false
+  },
+  "lock_sha256": "4594b92bdd5ddc2c529e81830b4a743544a8de790442710c1b686adab7a145e1",
+  "metadata_format": 2,
+  "package_dir": "python3-Markdown",
+  "package_dir_policy": "spec-basename",
+  "paths": {
+    "change_report": "METADATA/change-report.json",
+    "extra_gost_manifest": "SOURCES/sources.extra.gost",
+    "extra_sha256_manifest": "SOURCES/sources.extra.sha256",
+    "gost_manifest": "SOURCES/sources.gost",
+    "grype": null,
+    "lock": "SOURCES/sources.lock.json",
+    "openvex": null,
+    "sbom": "SBOM/sbom.cdx.json",
+    "sha256_manifest": "SOURCES/sources.sha256",
+    "sources_dir": "SOURCES",
+    "spec": "SPECS/python3-Markdown.spec",
+    "trivy": null,
+    "vulns_summary": null
+  },
+  "sources": {
+    "items": [
+      {
+        "dst_name": "Markdown-3.6.tar.gz",
+        "gost12": "3dd8f0fa662bf7e411308d95e5ddf98d271b08f37df9966ed8be77433eeb7b8b",
+        "index": 0,
+        "kind": "Source",
+        "pool_path": "Markdown-3.6.tar.gz",
+        "remote_url": "https://files.pythonhosted.org/packages/source/M/Markdown/Markdown-3.6.tar.gz",
+        "sha256": "ed4f41f6daecbeeb96e576ce414c41d2d876daa9a16cb35fa8ed8c2ddfad0224",
+        "size": 354715,
+        "token": "https://files.pythonhosted.org/packages/source/M/Markdown/Markdown-3.6.tar.gz",
+        "wanted": "Markdown-3.6.tar.gz"
+      }
+    ],
+    "patches_total": 0,
+    "sources_total": 1,
+    "total": 1
+  },
+  "spec": {
+    "epoch": null,
+    "evr": "3.6-1",
+    "gost12": "72859f9513c32b2d36716423a0895e91eb3b6ab60dbcc389d9fa6a9f8c10f130",
+    "license": "BSD-3-Clause",
+    "name_tag": "python3-Markdown",
+    "preprocessed_sha256": "d6ce2248bb11881cbe4a625acfaeef7f1169a1a3c37307f7f260b5fd103c2653",
+    "release": "1",
+    "sha256": "a4c50235dc2c58386c2f12dec1a0030f5b31b672077b0aa23e60d59d5d735180",
+    "summary": "Python module for converting Markdown to HTML",
+    "url": "https://pypi.org/project/Markdown/",
+    "version": "3.6"
+  },
+  "upstream_hints": {
+    "github": [],
+    "gitlab": [],
+    "hosts": [
+      "files.pythonhosted.org",
+      "pypi.org"
+    ]
+  }
+}

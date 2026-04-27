@@ -1,0 +1,134 @@
+{
+  "bomFormat": "CycloneDX",
+  "components": [
+    {
+      "externalReferences": [
+        {
+          "type": "website",
+          "url": "https://pypi.org/project/Markdown/"
+        }
+      ],
+      "licenses": [
+        {
+          "license": {
+            "name": "BSD-3-Clause"
+          }
+        }
+      ],
+      "name": "python3-Markdown",
+      "properties": [
+        {
+          "name": "niceos:package_dir",
+          "value": "python3-Markdown"
+        },
+        {
+          "name": "niceos:evr",
+          "value": "3.6-1"
+        },
+        {
+          "name": "niceos:spec_sha256",
+          "value": "a4c50235dc2c58386c2f12dec1a0030f5b31b672077b0aa23e60d59d5d735180"
+        },
+        {
+          "name": "niceos:lock_sha256",
+          "value": "4594b92bdd5ddc2c529e81830b4a743544a8de790442710c1b686adab7a145e1"
+        }
+      ],
+      "purl": "pkg:rpm/python3-Markdown@3.6-1",
+      "type": "library",
+      "version": "3.6-1"
+    },
+    {
+      "hashes": [
+        {
+          "alg": "SHA-256",
+          "content": "ed4f41f6daecbeeb96e576ce414c41d2d876daa9a16cb35fa8ed8c2ddfad0224"
+        }
+      ],
+      "name": "Markdown-3.6.tar.gz",
+      "properties": [
+        {
+          "name": "niceos:source_kind",
+          "value": "Source"
+        },
+        {
+          "name": "niceos:source_index",
+          "value": "0"
+        },
+        {
+          "name": "niceos:source_token",
+          "value": "https://files.pythonhosted.org/packages/source/M/Markdown/Markdown-3.6.tar.gz"
+        },
+        {
+          "name": "niceos:pool_path",
+          "value": "Markdown-3.6.tar.gz"
+        }
+      ],
+      "type": "file"
+    },
+    {
+      "name": "Markdown",
+      "properties": [
+        {
+          "name": "niceos:shadow_of_rpm",
+          "value": "python3-Markdown"
+        },
+        {
+          "name": "niceos:package_dir",
+          "value": "python3-Markdown"
+        }
+      ],
+      "purl": "pkg:pypi/Markdown@3.6",
+      "type": "library",
+      "version": "3.6"
+    }
+  ],
+  "metadata": {
+    "component": {
+      "externalReferences": [
+        {
+          "type": "website",
+          "url": "https://pypi.org/project/Markdown/"
+        }
+      ],
+      "licenses": [
+        {
+          "license": {
+            "name": "BSD-3-Clause"
+          }
+        }
+      ],
+      "name": "python3-Markdown",
+      "properties": [
+        {
+          "name": "niceos:package_dir",
+          "value": "python3-Markdown"
+        },
+        {
+          "name": "niceos:evr",
+          "value": "3.6-1"
+        },
+        {
+          "name": "niceos:spec_sha256",
+          "value": "a4c50235dc2c58386c2f12dec1a0030f5b31b672077b0aa23e60d59d5d735180"
+        },
+        {
+          "name": "niceos:lock_sha256",
+          "value": "4594b92bdd5ddc2c529e81830b4a743544a8de790442710c1b686adab7a145e1"
+        }
+      ],
+      "purl": "pkg:rpm/python3-Markdown@3.6-1",
+      "type": "library",
+      "version": "3.6-1"
+    },
+    "tools": [
+      {
+        "name": "mkcore.py",
+        "vendor": "NiceSOFT",
+        "version": "4.0"
+      }
+    ]
+  },
+  "specVersion": "1.4",
+  "version": 1
+}
